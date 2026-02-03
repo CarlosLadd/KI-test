@@ -1,0 +1,17 @@
+Month,Sales,Region,Category
+Jan,1000,North,Electronics
+Feb,1200,North,Electronics
+Mar,1100,North,Furniture
+Jan,800,South,Furniture
+Feb,900,South,Electronics
+Mar,950,South,Electronics
+Jan,1500,East,Clothing
+Feb,1600,East,Clothing
+Mar,1400,East,Furniture
+Jan,700,West,Electronics
+Feb,750,West,Clothing
+Mar,800,West,Furniture
+April,2000,North,Electronics
+April,1800,South,Furniture
+April,1500,East,Clothing
+April,900,West,Electronics

@@ -1,0 +1,37 @@
+.analysis-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.analysis-card-header {
+    margin-bottom: var(--spacing-4);
+}
+
+.analysis-title {
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-2);
+    color: var(--color-text-main);
+}
+
+.analysis-insight {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    background-color: var(--color-bg-body);
+    padding: var(--spacing-3);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-4);
+    line-height: 1.4;
+}
+
+.analysis-chart-container {
+    flex: 1;
+    min-height: 200px;
+    margin-bottom: var(--spacing-4);
+}
+
+.analysis-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+}
